@@ -1,0 +1,108 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: whitesmoke;
+}
+
+h1, h2, h3 {
+    color: midnightblue;
+    font-family: 'Georgia', serif;
+    text-align: center;
+    padding: 10px 0;
+}
+
+p, ul, li, td {
+    color: black;
+    line-height: 1.6;
+}
+
+section {
+    padding: 20px;
+    margin: 20px auto;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+}
+
+#date-contact {
+    background-color: lightcyan;
+}
+
+#componente-caracteristici {
+    background-color: lightyellow;
+}
+
+#structura-retea {
+    background-color: honeydew;
+}
+
+#monitorizare-resurse {
+    background-color: lavender;
+}
+#monitorizare-resurse p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    text-align: center;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    border: 3px solid midnightblue;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid silver;
+}
+
+th {
+    background-color: lavender;
+    color: midnightblue;
+}
+
+#diagrama-retea {
+    border-radius: 20px;
+    opacity: 0.9;
+    margin: 15px auto;   /* << ADĂUGAT */
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.imagine-container {
+    text-align: center;
+}
+
+#imagini-monitorizare img {
+    opacity: 1;
+    transition: opacity 0.3s;
+}
+
+#imagini-monitorizare img:hover {
+    opacity: 0.9;
+}
+#structura-retea ul {
+    text-align: center;
+    list-style-position: inside;
+    padding: 0;
+}
+.res-img {
+    max-width: 90%;
+    height: auto;
+}
+.res-img {
+    border-radius: 20px; 
+    transform: scale(0.90);
+    transform-origin: center;
+    display: block;
+    margin: 15px auto;
+}
+
+#imagini-monitorizare {
+    transform: scale(0.90);
+    transform-origin: center;
+
